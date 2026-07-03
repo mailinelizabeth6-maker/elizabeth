@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(151, 184, 184);
+}
+.imagen{
+   
+ display: flex;
+}
+img{
+    
+    border-radius: 10px;
+   
+
+}
